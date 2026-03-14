@@ -1,0 +1,12 @@
+biopython
+networkx
+numpy
+pandas
+torch
+torch-geometric
+transformers
+requests
+scikit-learn
+tqdm
+matplotlib
+seaborn

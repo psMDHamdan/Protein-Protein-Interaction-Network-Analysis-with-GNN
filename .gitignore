@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data (except results we want to keep)
+data/*.txt
+data/*.fa
+data/*.csv
+data/*.pt
+!data/*.png
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
